@@ -1,0 +1,6 @@
+{
+  "name": "PhotoFlow Pro",
+  "description": "Plataforma completa de gestão para fotógrafos profissionais (CRM, ERP, Agenda, Financeiro e Portal do Cliente)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
